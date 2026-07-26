@@ -8,6 +8,5 @@ backend/uploads/*
 !backend/uploads/.gitkeep
 backend/gradcam_outputs/*
 !backend/gradcam_outputs/.gitkeep
-backend/saved_models/*.pth
 .DS_Store
 *.ipynb_checkpoints
