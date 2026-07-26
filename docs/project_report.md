@@ -1,11 +1,12 @@
 # Advanced AI Medical Intelligence Platform
 ## OsteoLens — Knee Osteoarthritis Severity Grading
 
-**Author:** [Your Name]
+**Author:** Soham Sontakke
 **Submitted for:** AI/ML Engineer Technical Evaluation
-**Date:** [Submission Date]
-**GitHub Repository:** [link]
-**Live Deployment:** [link, if deployed]
+**Date:** 07-26-2026
+**GitHub Repository:** https://github.com/sohamsontakke/Advanced-AI-Medical-Intelligence-Platform
+**Live Deployment (Frontend):** https://advanced-ai-medical-intelligence-pl-ruby.vercel.app/
+**Live Deployment (Backend / API docs):** https://advanced-ai-medical-intelligence-platform-lpn1.onrender.com/docs
 
 ---
 
