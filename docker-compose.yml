@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    container_name: knee-oa-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    volumes:
+      - ./backend/saved_models:/app/saved_models
+      - ./backend/uploads:/app/uploads
+      - ./backend/gradcam_outputs:/app/gradcam_outputs
+      - ./backend/knee_oa.db:/app/knee_oa.db
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: knee-oa-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
